@@ -14,6 +14,7 @@ export const metadata = {
     canonical: "https://dointeriorsyourself.com/vastu",
   },
 };
+
 export default function Vastu() {
   return (
     <>
@@ -24,6 +25,27 @@ export default function Vastu() {
       <Imp />
       <Seven />
       <Footer />
+
+      {/* Service Schema - Vastu Consultation */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Online Vastu Consultation",
+            "serviceType": "Vastu consultation",
+            "provider": {
+              "@type": "Organization",
+              "name": "DIY Interiors",
+              "url": "https://dointeriorsyourself.com"
+            },
+            "areaServed": "IN",
+            "url": "https://dointeriorsyourself.com/vastu",
+            "description": "Practical, modern Vastu guidance focused on spatial alignment and functional flow, without superstition."
+          })
+        }}
+      />
     </>
   );
 }

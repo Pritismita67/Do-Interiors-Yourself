@@ -16,6 +16,7 @@ export const metadata = {
     canonical: "https://dointeriorsyourself.com/custom-design",
   },
 };
+
 export default function CustomDesign() {
   return (
     <>
@@ -27,6 +28,27 @@ export default function CustomDesign() {
     <Five />
     <Vision />
     <Footer />
+
+    {/* Service Schema - Custom Design Consultation */}
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{
+        __html: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Custom Online Interior Design Consultation",
+          "serviceType": "Online interior design consultation",
+          "provider": {
+            "@type": "Organization",
+            "name": "DIY Interiors",
+            "url": "https://dointeriorsyourself.com"
+          },
+          "areaServed": "IN",
+          "url": "https://dointeriorsyourself.com/custom-design",
+          "description": "One-on-one online interior design consultation including 2D layouts, 3D visuals, moodboards, shopping lists and execution guidance."
+        })
+      }}
+    />
     </>
   );
 }

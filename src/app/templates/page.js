@@ -27,6 +27,27 @@ export default function Templates() {
    <Proven />
    <Help />
    <Footer />
+
+   {/* Service Schema - Ready-Made Templates */}
+   <script
+     type="application/ld+json"
+     dangerouslySetInnerHTML={{
+       __html: JSON.stringify({
+         "@context": "https://schema.org",
+         "@type": "Service",
+         "name": "Ready-Made Interior Design Templates",
+         "serviceType": "Online interior design templates",
+         "provider": {
+           "@type": "Organization",
+           "name": "DIY Interiors",
+           "url": "https://dointeriorsyourself.com"
+         },
+         "areaServed": "IN",
+         "url": "https://dointeriorsyourself.com/templates",
+         "description": "Ready-made room design templates with 2D layout, 3D visual, moodboard, shopping list, and setup guidance for self-execution."
+       })
+     }}
+   />
    </>
   );
 }
