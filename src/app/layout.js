@@ -12,6 +12,18 @@ export default function RootLayout({ children }) {
       <body>
         <Navbar />
         {children}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              "name": "DIY Interiors",
+              "url": "https://dointeriorsyourself.com",
+              "logo": "https://dointeriorsyourself.com/logo.png"
+            })
+          }}
+        />
       </body>
     </html>
   );
