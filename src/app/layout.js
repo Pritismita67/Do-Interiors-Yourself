@@ -4,6 +4,9 @@ import './globals.css';
 export const metadata = {
   title: 'DIY Interiors',
   description: 'Professional design. Your execution. Your budget.',
+  icons: {
+    icon: '/bgimg.png',
+  },
 };
 
 export default function RootLayout({ children }) {
