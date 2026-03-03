@@ -22,7 +22,7 @@ export default function RootLayout({ children }) {
               "@type": "Organization",
               "name": "DIY Interiors",
               "url": "https://dointeriorsyourself.com",
-              "logo": "https://dointeriorsyourself.com/logo.png",
+              "logo": "https://dointeriorsyourself.com/bgimg.png",
               "description": "DIY Interiors provides online interior design plans, templates, and consultations so homeowners can execute confidently at their own pace.",
               "sameAs": [
                 "https://www.instagram.com/diyhousetalks?igsh=MW8wZ3l4NDY5aWVzbw==",
