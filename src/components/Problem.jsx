@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 import './Problem.css';
 
 const Problem = () => {
@@ -7,9 +8,12 @@ const Problem = () => {
       <div className="problem-container">
         <div className="problem-content">
           <div className="problem-image">
-            <img 
+            <Image 
               src="https://www.bhg.com/thmb/RZyEMDRcdOeIaTxA3HRWM22Rul0=/5118x0/filters:no_upscale():strip_icc()/103318785-f97f64f57d5a4e7db5eec8d649200092.jpg" 
-              alt="Modern living space with contemporary design" 
+              alt="Modern living space with contemporary design"
+              width={600}
+              height={400}
+              priority
             />
           </div>
           

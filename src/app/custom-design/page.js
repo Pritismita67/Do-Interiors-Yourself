@@ -8,12 +8,33 @@ import One from "./One";
 import Unique from "./Unique";
 import Vision from "./Vision";
 
-
 export const metadata = {
-  title: "Custom Home interior design | Interior Design Consultant | DIY Interiors",
-  description: "Custom and personalised interior design consultation by professional architects and designers, delivering 3D drawings, 2D layouts, moodboards with product references, a dedicated designer, and 30 days WhatsApp support.",
+  title: "Online Interior Design Consultation in India | Custom Room Design Plans | DIY Interiors",
+  description:
+    "Work 1:1 with an online interior designer to get personalized 2D layouts, 3D visuals, moodboards and a shopping list. No site visits. You execute at your pace.",
   alternates: {
     canonical: "https://dointeriorsyourself.com/custom-design",
+  },
+  openGraph: {
+    title: "Online Interior Design Consultation | DIY Interiors",
+    description:
+      "1:1 custom room design plans online. Get 2D layout, 3D visuals, moodboard and shopping list.",
+    url: "https://dointeriorsyourself.com/custom-design",
+    type: "website",
+    images: [
+      {
+        url: "https://dointeriorsyourself.com/og-custom.jpg",
+        width: 1200,
+        height: 630,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Online Interior Design Consultation | DIY Interiors",
+    description:
+      "Personalized room design plan online. No site visits. Execute at your pace.",
+    images: ["https://dointeriorsyourself.com/og-custom.jpg"],
   },
 };
 

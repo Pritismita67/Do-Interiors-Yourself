@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import './Analysis.css';
 
 const Analysis = () => {
@@ -9,17 +10,17 @@ const Analysis = () => {
     <div className="analysis-container">
       <div className="analysis-content">
 
-        {/* Image Section — same structure as custom-image-wrapper */}
         <div className="analysis-image">
-          <img
+          <Image
             src="/c1.jpg"
             alt="Modern living room with Vastu principles"
+            width={600}
+            height={400}
+            loading="lazy"
           />
         </div>
 
-        {/* Text Section — same structure as custom-text-section */}
         <div className="analysis-text">
-
           <div className="analysis-icon">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
               <circle cx="12" cy="12" r="10" stroke="#C17A5C" strokeWidth="2"/>
@@ -28,9 +29,7 @@ const Analysis = () => {
           </div>
 
           <h2 className="analysis-title">Vastu Consultation</h2>
-
           <p className="analysis-subtitle">Harmony meets modern living</p>
-
           <p className="analysis-description">
             Professional Vastu guidance without superstition. Practical solutions
             that work with your design, not against it. Optional add-on to any service.
@@ -76,7 +75,6 @@ const Analysis = () => {
               Learn About Vastu
             </Link>
           </div>
-
         </div>
       </div>
     </div>

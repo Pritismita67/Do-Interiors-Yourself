@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 import './Yellow.css';
 
 const Yellow = () => {
@@ -124,7 +125,7 @@ const Yellow = () => {
     );
   };
 
-  const ImageGallery = ({ images, templateTitle }) => {
+  const ImageGallery = ({ images, templateTitle, isFirstCard }) => {
     const [currentIndex, setCurrentIndex] = useState(0);
 
     const scrollToImage = (index) => {
@@ -151,13 +152,18 @@ const Yellow = () => {
           onScroll={handleScroll}
         >
           {images.map((image, index) => (
-            <img
-              key={index}
-              src={image}
-              alt={`${templateTitle} - View ${index + 1}`}
-              className="yellow-img"
-              onClick={() => openFullscreen(images, index)}
-            />
+            <div key={index} className="yellow-img">
+              <Image
+                src={image}
+                alt={`${templateTitle} - View ${index + 1}`}
+                width={600}
+                height={400}
+                priority={isFirstCard && index === 0}
+                loading={isFirstCard && index === 0 ? 'eager' : 'lazy'}
+                onClick={() => openFullscreen(images, index)}
+                style={{ cursor: 'pointer', width: '100%', height: '100%', objectFit: 'cover' }}
+              />
+            </div>
           ))}
         </div>
 
@@ -208,7 +214,7 @@ const Yellow = () => {
     );
   };
 
-  const TemplateCard = ({ template }) => (
+  const TemplateCard = ({ template, isFirstCard }) => (
     <div className="yellow-card">
       {template.isPopular && (
         <div className="yellow-popular-tag">
@@ -217,7 +223,7 @@ const Yellow = () => {
         </div>
       )}
 
-      <ImageGallery images={template.images} templateTitle={template.title} />
+      <ImageGallery images={template.images} templateTitle={template.title} isFirstCard={isFirstCard} />
 
       <div className="yellow-card-body">
         <h3 className="yellow-card-title">{template.title}</h3>
@@ -232,8 +238,8 @@ const Yellow = () => {
             <span className="yellow-price">{template.price}</span>
             <span className="yellow-price-label">Complete design pack</span>
           </div>
-          <a
-            href={whatsappLink}
+          
+            <a href={whatsappLink}
             target="_blank"
             rel="noopener noreferrer"
             className="yellow-btn"
@@ -247,7 +253,6 @@ const Yellow = () => {
   );
 
   return (
-    // ✅ id="templates-section" here is what Browse.jsx scrolls to
     <section className="yellow-section" id="templates-section">
       <div className="yellow-wrapper">
         <div className="yellow-header">
@@ -278,8 +283,8 @@ const Yellow = () => {
 
         {firstRowTemplates.length > 0 && (
           <div className="yellow-grid yellow-grid-first">
-            {firstRowTemplates.map((template) => (
-              <TemplateCard key={template.id} template={template} />
+            {firstRowTemplates.map((template, index) => (
+              <TemplateCard key={template.id} template={template} isFirstCard={index === 0} />
             ))}
           </div>
         )}
@@ -287,7 +292,7 @@ const Yellow = () => {
         {secondRowTemplates.length > 0 && (
           <div className={`yellow-grid ${secondRowTemplates.length === 2 ? 'yellow-grid-second' : 'yellow-grid-first'}`}>
             {secondRowTemplates.map((template) => (
-              <TemplateCard key={template.id} template={template} />
+              <TemplateCard key={template.id} template={template} isFirstCard={false} />
             ))}
           </div>
         )}

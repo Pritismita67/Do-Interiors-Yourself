@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 import './Led.css';
 
 const Led = () => {
@@ -28,9 +29,12 @@ const Led = () => {
         </div>
         
         <div className="led-image">
-          <img 
+          <Image 
             src="https://www.decorpot.com/images/blogimage1860911308luxurious-flooring-for-beautiful-and-luxurious-bedroom-interior-design.jpg" 
-            alt="Lifestyle-led design living room with natural light" 
+            alt="Lifestyle-led design living room with natural light"
+            width={600}
+            height={400}
+            loading="lazy"
           />
         </div>
       </div>

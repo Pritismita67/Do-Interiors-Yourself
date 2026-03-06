@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 import './Crew.css';
 
 const Crew = () => {
@@ -16,17 +17,23 @@ const Crew = () => {
 
         <div className="crew-grid">
           <div className="crew-card">
-            <img
+            <Image
               src="/b2.jpg"
               alt="Living room interior design"
               className="crew-image"
+              width={600}
+              height={400}
+              loading="lazy"
             />
           </div>
           <div className="crew-card">
-            <img
+            <Image
               src="/b1.jpg"
               alt="Modern living room design"
               className="crew-image"
+              width={600}
+              height={400}
+              loading="lazy"
             />
           </div>
         </div>

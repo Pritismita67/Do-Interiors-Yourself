@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 import './Space.css';
 
 const Space = () => {
@@ -34,10 +35,13 @@ const Space = () => {
           </div>
           
           <div className="image-content">
-            <img 
+            <Image 
               src="/v2.jpg" 
               alt="Modern interior design with natural light and open space" 
               className="vastu-image"
+              width={600}
+              height={400}
+              loading="lazy"
             />
           </div>
         </div>

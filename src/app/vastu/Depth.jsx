@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 import './Depth.css';
 
 const Depth = () => {
@@ -48,10 +49,13 @@ const Depth = () => {
           {services.map((service, index) => (
             <div key={index} className="depth-card">
               <div className="depth-card-image">
-                <img 
+                <Image 
                   src={service.image} 
                   alt={service.title}
                   className="service-image"
+                  width={600}
+                  height={400}
+                  loading="lazy"
                 />
               </div>
               

@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 import './What.css';
 
 const What = () => {
@@ -25,9 +26,12 @@ const What = () => {
           </div>
           
           <div className="what-image">
-            <img 
+            <Image 
               src="https://images.woodenstreet.de/image/data/Looks/1.jpg" 
-              alt="Modern living room with neutral tones and natural decor" 
+              alt="Modern living room with neutral tones and natural decor"
+              width={600}
+              height={400}
+              priority
             />
           </div>
         </div>

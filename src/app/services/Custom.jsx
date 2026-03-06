@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import './Custom.css';
 
 const Custom = () => {
@@ -9,10 +10,13 @@ const Custom = () => {
         {/* Image Section */}
         <div className="custom-image-wrapper">
           <div className="popular-badge">Most Popular</div>
-          <img 
+          <Image 
             src="/custom.jpg" 
             alt="Custom design consultation living room" 
             className="custom-image"
+            width={600}
+            height={400}
+            loading="lazy"
           />
         </div>
         

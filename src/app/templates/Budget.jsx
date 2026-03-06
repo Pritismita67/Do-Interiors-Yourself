@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 import './Budget.css';
 
 const Budget = () => {
@@ -19,10 +20,13 @@ const Budget = () => {
           </p>
         </div>
         <div className="budget-image-wrapper">
-          <img 
+          <Image 
             src="https://closetsworld.com/wp-content/uploads/2024/08/ClosetsWorld-KSA-FullBedroomsSets-12.webp" 
             alt="Modern bedroom design with dark walls and elegant furniture" 
             className="budget-image"
+            width={600}
+            height={400}
+            loading="lazy"
           />
         </div>
       </div>

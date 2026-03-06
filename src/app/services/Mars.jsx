@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import './Mars.css';
 
 const Mars = () => {
@@ -10,10 +11,13 @@ const Mars = () => {
       <div className="mars-content">
         {/* Image Section */}
         <div className="mars-image-wrapper">
-          <img 
+          <Image 
             src="https://decoratly.com/landing/styles/minimalist-main.jpg"
             alt="Ready-made living room design template" 
             className="mars-image"
+            width={600}
+            height={400}
+            priority
           />
         </div>
         
@@ -37,7 +41,6 @@ const Mars = () => {
             implement. Perfect for those who want quick, beautiful results without the wait.
           </p>
 
-          {/* Separate centered wrapper for features list on mobile */}
           <div className="mars-features-wrapper">
             <ul className="mars-features-list">
               <li className="mars-feature-item">

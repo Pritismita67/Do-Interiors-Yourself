@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import './Varies.css';
 
 const Varies = () => {
@@ -9,9 +10,12 @@ const Varies = () => {
     <div className="varies-container">
       <div className="varies-content">
         <div className="varies-image">
-          <img 
+          <Image 
             src="/vastu.jpg" 
             alt="Modern living room with Vastu principles"
+            width={600}
+            height={400}
+            loading="lazy"
           />
         </div>
         
@@ -24,9 +28,7 @@ const Varies = () => {
           </div>
           
           <h2 className="varies-title">Vastu Consultation</h2>
-          
           <p className="varies-subtitle">Harmony meets modern living</p>
-          
           <p className="varies-description">
             Professional Vastu guidance without superstition. Practical solutions that 
             work with your design, not against it. Optional add-on to any service.
@@ -68,7 +70,6 @@ const Varies = () => {
           <div className="varies-pricing">
             <h3 className="pricing-title">Starting from ₹2,999</h3>
             <p className="pricing-subtitle">Pricing varies by scope</p>
-            
             <Link href="/vastu" className="vastu-button">
               Learn About Vastu
             </Link>

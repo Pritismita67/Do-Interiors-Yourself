@@ -9,10 +9,32 @@ import Refresh from "./Refresh";
 import Yellow from "./Yellow";
 
 export const metadata = {
-  title: "Living Room Design Templates Online | Interior Layout Plans | DIY Interiors",
-  description: "Download ready-made interior design templates with 2D layouts, 3D views and shopping lists. Affordable room design plans for easy self-execution.",
+  title: "Interior Design Templates Online | 2D Layout + 3D + Shopping List | DIY Interiors",
+  description:
+    "Browse ready-made interior design templates for living rooms and more. Get 2D layouts, 3D visuals, moodboards and shopping lists. Affordable, instant and easy to execute.",
   alternates: {
     canonical: "https://dointeriorsyourself.com/templates",
+  },
+  openGraph: {
+    title: "Interior Design Templates Online | DIY Interiors",
+    description:
+      "Ready-made room design templates with 2D layout, 3D visuals, moodboard and shopping list.",
+    url: "https://dointeriorsyourself.com/templates",
+    type: "website",
+    images: [
+      {
+        url: "https://dointeriorsyourself.com/og-templates.jpg",
+        width: 1200,
+        height: 630,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Interior Design Templates Online | DIY Interiors",
+    description:
+      "Ready-made room templates with 2D + 3D + shopping list. Instant and affordable.",
+    images: ["https://dointeriorsyourself.com/og-templates.jpg"],
   },
 };
 
