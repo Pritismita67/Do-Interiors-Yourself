@@ -129,7 +129,7 @@ const Footer = () => {
           <h3 className="footer-heading">Get Started</h3>
           <p className="footer-cta-text">Ready to design your home?</p>
           <a 
-            href="https://api.whatsapp.com/send?phone=917710051499" 
+            href="https://wa.me/message/DAP4KDMXAEYOO1?text=Hello" 
             target="_blank" 
             rel="noopener noreferrer"
             className="whatsapp-footer-button"

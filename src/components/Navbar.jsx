@@ -35,7 +35,7 @@ const Navbar = () => {
         <div className="mobile-actions">
           {/* WhatsApp Icon Button - Mobile & Tablet */}
           <a 
-            href="https://api.whatsapp.com/send?phone=917710051499" 
+            href="https://wa.me/message/DAP4KDMXAEYOO1?text=Hello" 
             target="_blank"
             rel="noopener noreferrer"
             className="whatsapp-btn-mobile"
@@ -92,7 +92,7 @@ const Navbar = () => {
           {/* WhatsApp Button in Mobile Menu */}
           <li className="nav-item nav-item-mobile-whatsapp">
             <a 
-              href="https://api.whatsapp.com/send?phone=917710051499" 
+              href="https://wa.me/message/DAP4KDMXAEYOO1?text=Hello" 
               target="_blank"
               rel="noopener noreferrer"
               className="whatsapp-btn-menu-mobile"
@@ -114,7 +114,7 @@ const Navbar = () => {
         {/* WhatsApp CTA Button - Desktop Right Side - SEPARATE DIV */}
         <div className="whatsapp-cta-wrapper">
           <a 
-            href="https://api.whatsapp.com/send?phone=917710051499" 
+            href="https://wa.me/message/DAP4KDMXAEYOO1?text=Hello" 
             target="_blank"
             rel="noopener noreferrer"
             className="whatsapp-btn-desktop"

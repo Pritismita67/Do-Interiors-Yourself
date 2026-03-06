@@ -2,7 +2,7 @@ import React from 'react';
 import './Help.css';
 
 const Help = () => {
-  const whatsappLink = 'https://api.whatsapp.com/send?phone=917710051499';
+  const whatsappLink = 'https://wa.me/message/DAP4KDMXAEYOO1?text=Hello';
 
   return (
     <section className="help-section">

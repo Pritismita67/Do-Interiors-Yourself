@@ -5,7 +5,7 @@ import './Seven.css';
 
 const Seven = () => {
   const handleTalkToExpert = () => {
-    window.open('https://api.whatsapp.com/send?phone=917710051499', '_blank');
+    window.open('https://wa.me/message/DAP4KDMXAEYOO1?text=Hello', '_blank');
   };
 
   return (

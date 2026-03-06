@@ -99,7 +99,7 @@ const Yellow = () => {
     { name: 'Home Office', count: getCategoryCount('Home Office') }
   ];
 
-  const whatsappLink = 'https://api.whatsapp.com/send?phone=917710051499';
+  const whatsappLink = 'https://wa.me/message/DAP4KDMXAEYOO1?text=Hello';
 
   const openFullscreen = (images, index) => {
     setFullscreenImage(images);

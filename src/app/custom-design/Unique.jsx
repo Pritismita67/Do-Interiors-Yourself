@@ -19,7 +19,7 @@ const Unique = () => {
         </p>
         
         <a 
-          href="https://api.whatsapp.com/send?phone=917710051499" 
+          href="https://wa.me/message/DAP4KDMXAEYOO1?text=Hello" 
           target="_blank" 
           rel="noopener noreferrer"
           className="unique-cta-button"
