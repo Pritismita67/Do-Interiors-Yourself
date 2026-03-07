@@ -25,7 +25,7 @@ export const metadata = {
     type: "website",
     images: [
       {
-        url: "https://dointeriorsyourself.com/og-free-guide.jpg",
+        url: "https://dointeriorsyourself.com/og-free-guide.webp",
         width: 1200,
         height: 630,
       },
@@ -36,7 +36,7 @@ export const metadata = {
     title: "Free Interior Design Guide | DIY Interiors",
     description:
       "Free room planning guide with layout, lighting and budgeting tips.",
-    images: ["https://dointeriorsyourself.com/og-free-guide.jpg"],
+    images: ["https://dointeriorsyourself.com/og-free-guide.webp"],
   },
 };
 

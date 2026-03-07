@@ -23,7 +23,7 @@ export const metadata = {
     type: "website",
     images: [
       {
-        url: "https://dointeriorsyourself.com/og-templates.jpg",
+        url: "https://dointeriorsyourself.com/og-templates.webp",
         width: 1200,
         height: 630,
       },
@@ -34,7 +34,7 @@ export const metadata = {
     title: "Interior Design Templates Online | DIY Interiors",
     description:
       "Ready-made room templates with 2D + 3D + shopping list. Instant and affordable.",
-    images: ["https://dointeriorsyourself.com/og-templates.jpg"],
+    images: ["https://dointeriorsyourself.com/og-templates.webp"],
   },
 };
 

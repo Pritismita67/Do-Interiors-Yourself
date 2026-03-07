@@ -20,7 +20,7 @@ export const metadata = {
     type: "website",
     images: [
       {
-        url: "https://dointeriorsyourself.com/og-vastu.jpg",
+        url: "https://dointeriorsyourself.com/og-vastu.webp",
         width: 1200,
         height: 630,
       },
@@ -30,7 +30,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Online Vastu Consultation | DIY Interiors",
     description: "Practical Vastu guidance integrated with modern interior design.",
-    images: ["https://dointeriorsyourself.com/og-vastu.jpg"],
+    images: ["https://dointeriorsyourself.com/og-vastu.webp"],
   },
 };
 

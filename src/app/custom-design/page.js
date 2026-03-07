@@ -34,7 +34,7 @@ export const metadata = {
     title: "Online Interior Design Consultation | DIY Interiors",
     description:
       "Personalized room design plan online. No site visits. Execute at your pace.",
-    images: ["https://dointeriorsyourself.com/og-custom.jpg"],
+    images: ["https://dointeriorsyourself.com/og-custom.webp"],
   },
 };
 

@@ -19,7 +19,7 @@ export const metadata = {
     type: "website",
     images: [
       {
-        url: "https://dointeriorsyourself.com/og-services.jpg",
+        url: "https://dointeriorsyourself.com/og-services.webp",
         width: 1200,
         height: 630,
       },
@@ -29,7 +29,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Online Interior Design Services | DIY Interiors",
     description: "Templates, custom design and Vastu guidance delivered online.",
-    images: ["https://dointeriorsyourself.com/og-services.jpg"],
+    images: ["https://dointeriorsyourself.com/og-services.webp"],
   },
 };
 
