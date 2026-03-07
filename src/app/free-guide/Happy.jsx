@@ -62,7 +62,7 @@ export default function Happy() {
   };
 
   return (
-    <section className="happy-hero">
+    <section id="happy-form-section" className="happy-hero">
       <div className="happy-blob1" aria-hidden="true" />
       <div className="happy-blob2" aria-hidden="true" />
 

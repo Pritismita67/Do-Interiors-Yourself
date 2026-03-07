@@ -1,7 +1,16 @@
+'use client';
+
 import React from 'react';
 import './Ten.css';
 
 const Ten = () => {
+  const handleGetKit = () => {
+    const formSection = document.getElementById('happy-form-section');
+    if (formSection) {
+      formSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
   return (
     <div className="ten-container">
       <div className="ten-content">
@@ -38,14 +47,12 @@ const Ten = () => {
           </li>
         </ul>
 
-        <a
-          href="https://wa.me/message/DAP4KDMXAEYOO1?text=Hello"
-          target="_blank"
-          rel="noopener noreferrer"
+        <button
+          onClick={handleGetKit}
           className="ten-button"
         >
           Get The Kit Now
-        </a>
+        </button>
 
       </div>
     </div>

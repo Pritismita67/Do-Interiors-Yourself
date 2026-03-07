@@ -1,7 +1,16 @@
+'use client';
+
 import React from 'react';
 import './Twenty.css';
 
 const Twenty = () => {
+  const handleGetKit = () => {
+    const formSection = document.getElementById('happy-form-section');
+    if (formSection) {
+      formSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
   return (
     <div className="twenty-container">
       <div className="twenty-content">
@@ -14,14 +23,12 @@ const Twenty = () => {
           Get instant access to the Start-Right Interior Decision Kit and avoid costly mistakes.
         </p>
 
-        <a
-          href="https://wa.me/message/DAP4KDMXAEYOO1?text=Hello"
-          target="_blank"
-          rel="noopener noreferrer"
+        <button
+          onClick={handleGetKit}
           className="twenty-button"
         >
           Get Your Free Kit Now
-        </a>
+        </button>
 
         <div className="twenty-badges">
           <div className="twenty-badge">

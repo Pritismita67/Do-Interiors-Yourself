@@ -1,7 +1,16 @@
+'use client';
+
 import React from 'react';
 import './Alen.css';
 
 const Alen = () => {
+  const handleGetKit = () => {
+    const formSection = document.getElementById('happy-form-section');
+    if (formSection) {
+      formSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
   return (
     <div className="alen-container">
       <div className="alen-content">
@@ -68,14 +77,12 @@ const Alen = () => {
 
         </div>
 
-        <a
-          href="https://wa.me/message/DAP4KDMXAEYOO1?text=Hello"
-          target="_blank"
-          rel="noopener noreferrer"
+        <button
+          onClick={handleGetKit}
           className="alen-button"
         >
           Get The Kit Now
-        </a>
+        </button>
 
       </div>
     </div>
