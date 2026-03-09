@@ -9,6 +9,7 @@ import Unique from "./Unique";
 import Vision from "./Vision";
 
 export const metadata = {
+  metadataBase: new URL("https://dointeriorsyourself.com"),
   title: "Online Interior Design Consultation in India | Custom Room Design Plans | DIY Interiors",
   description:
     "Work 1:1 with an online interior designer to get personalized 2D layouts, 3D visuals, moodboards and a shopping list. No site visits. You execute at your pace.",
@@ -23,9 +24,10 @@ export const metadata = {
     type: "website",
     images: [
       {
-        url: "https://dointeriorsyourself.com/og-custom.jpg",
+        url: "/og-custom.webp",
         width: 1200,
         height: 630,
+        alt: "Online Interior Design Consultation | DIY Interiors",
       },
     ],
   },
@@ -34,42 +36,42 @@ export const metadata = {
     title: "Online Interior Design Consultation | DIY Interiors",
     description:
       "Personalized room design plan online. No site visits. Execute at your pace.",
-    images: ["https://dointeriorsyourself.com/og-custom.webp"],
+    images: ["/og-custom.webp"],
   },
 };
 
 export default function CustomDesign() {
   return (
     <>
-    <Unique />
-    <Led />
-    <One />
-    <Guidance />
-    <Four />
-    <Five />
-    <Vision />
-    <Footer />
+      <Unique />
+      <Led />
+      <One />
+      <Guidance />
+      <Four />
+      <Five />
+      <Vision />
+      <Footer />
 
-    {/* Service Schema - Custom Design Consultation */}
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{
-        __html: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "Service",
-          "name": "Custom Online Interior Design Consultation",
-          "serviceType": "Online interior design consultation",
-          "provider": {
-            "@type": "Organization",
-            "name": "DIY Interiors",
-            "url": "https://dointeriorsyourself.com"
-          },
-          "areaServed": "IN",
-          "url": "https://dointeriorsyourself.com/custom-design",
-          "description": "One-on-one online interior design consultation including 2D layouts, 3D visuals, moodboards, shopping lists and execution guidance."
-        })
-      }}
-    />
+      {/* Service Schema - Custom Design Consultation */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Custom Online Interior Design Consultation",
+            "serviceType": "Online interior design consultation",
+            "provider": {
+              "@type": "Organization",
+              "name": "DIY Interiors",
+              "url": "https://dointeriorsyourself.com"
+            },
+            "areaServed": "IN",
+            "url": "https://dointeriorsyourself.com/custom-design",
+            "description": "One-on-one online interior design consultation including 2D layouts, 3D visuals, moodboards, shopping lists and execution guidance."
+          })
+        }}
+      />
     </>
   );
 }
