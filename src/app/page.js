@@ -38,11 +38,9 @@ export default function Page() {
   <Problem />
   <Simple />
   <Made />
-  {/* <Templates /> */}
   <Mars />
   <Custom />
   <Varies />
-  {/* <Analysis /> */}
   <Transform />
   <Footer />
   </>

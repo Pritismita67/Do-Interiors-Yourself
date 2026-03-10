@@ -95,8 +95,8 @@
   box-shadow: 0 4px 15px rgba(212, 105, 91, 0.4);
   animation: fadeInUp 1s ease-out 0.6s both;
   font-family: "DM Sans", sans-serif;
-  border: none;        /* ← add this one line */
-  cursor: pointer;     /* ← add this too so it stays a hand cursor */
+  border: none;
+  cursor: pointer;
 }
 .cta-button:hover {
   background-color: #c45a4a;
@@ -174,7 +174,7 @@
   .hero-section {
     align-items: flex-start;
     padding-top: 15vh;
-    background-image: url('/m1.jpg');
+    background-image: url('/m1.webp');
   }
 
   .hero-content {
@@ -234,7 +234,7 @@
 
 /* Mobile Small (320px to 375px) */
 @media screen and (max-width: 375px) {
-  .hero-section { padding-top: 14vh; background-image: url('/m1.jpg'); }
+  .hero-section { padding-top: 14vh; background-image: url('/m1.webp'); }
   .hero-content { padding: 0 1.25rem; }
   .hero-subtitle { font-size: 0.74rem; letter-spacing: 2.2px; margin-bottom: 0.9rem; }
   .hero-title { font-size: 2rem; margin-bottom: 0.9rem; }
@@ -244,7 +244,7 @@
 
 /* Extra Small Mobile (below 320px) */
 @media screen and (max-width: 319px) {
-  .hero-section { padding-top: 12vh; background-image: url('/m1.jpg'); }
+  .hero-section { padding-top: 12vh; background-image: url('/m1.webp'); }
   .hero-content { padding: 0 1rem; }
   .hero-subtitle { font-size: 0.7rem; letter-spacing: 1.8px; margin-bottom: 0.75rem; }
   .hero-title { font-size: 1.75rem; margin-bottom: 0.75rem; }
