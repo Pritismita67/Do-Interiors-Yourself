@@ -66,6 +66,22 @@ export default function RootLayout({ children }) {
           }}
         />
 
+        {/* Gupshup Widget */}
+<Script
+  id="gupshup-widget"
+  strategy="afterInteractive"
+  dangerouslySetInnerHTML={{
+    __html: `
+      var script = document.createElement('script');
+      script.id = 'gs-sdk';
+      script.src = 'https://web-widget.gupshup.io/v3/demo/static/js/sdk.js';
+      script.setAttribute('appId', '9817d92b-2eae-4e62-bf25-3b5266563193');
+      script.setAttribute('ref', 'ar');
+      document.body.appendChild(script);
+    `
+  }}
+/>
+
       </body>
     </html>
   );
